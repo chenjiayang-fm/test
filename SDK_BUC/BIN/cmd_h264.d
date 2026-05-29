@@ -1,0 +1,12 @@
+.\bin\cmd_h264.o: ..\COMMON_SRC\CLI\command\cmd_h264.c
+.\bin\cmd_h264.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\cmd_h264.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\bin\cmd_h264.o: ..\COMMON_LIB\header\H264_API.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\cmd_h264.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\cmd_h264.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CLI\include\cmd_h264.h
+.\bin\cmd_h264.o: ..\COMMON_SRC\CLI\CLI.h

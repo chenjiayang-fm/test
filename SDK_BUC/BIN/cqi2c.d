@@ -1,0 +1,13 @@
+.\bin\cqi2c.o: ..\COMMON_SRC\CQI2C\CQI2C.c
+.\bin\cqi2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\cqi2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\cqi2c.o: ..\COMMON_SRC\CQI2C\CQI2C.h
+.\bin\cqi2c.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\cqi2c.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\cqi2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\cqi2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\cqi2c.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\cqi2c.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\cqi2c.o: ..\COMMON_LIB\header\CQ_API.h
+.\bin\cqi2c.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\cqi2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h

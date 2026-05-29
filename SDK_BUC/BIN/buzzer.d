@@ -1,0 +1,14 @@
+.\bin\buzzer.o: ..\COMMON_SRC\Buzzer\Buzzer.c
+.\bin\buzzer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\bin\buzzer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\buzzer.o: ..\COMMON_SRC\Buzzer\Buzzer.h
+.\bin\buzzer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\buzzer.o: ..\COMMON_LIB\header\ADO_API.h
+.\bin\buzzer.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\buzzer.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\buzzer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\buzzer.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\buzzer.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\buzzer.o: .\SRC\APP\APP_CFG_SEL.h
+.\bin\buzzer.o: .\SRC\Boards\bsp_select.h
+.\bin\buzzer.o: ..\COMMON_SRC\SEN\SEN_TYPE.h

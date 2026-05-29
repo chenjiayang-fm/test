@@ -1,0 +1,9 @@
+.\bin\rtc_pcf85063a.o: ..\COMMON_SRC\RTC_EXT\RTC_PCF85063A.c
+.\bin\rtc_pcf85063a.o: ..\COMMON_SRC\RTC_EXT\RTC_PCF85063A.h
+.\bin\rtc_pcf85063a.o: .\SRC\APP\APP_CFG.h
+.\bin\rtc_pcf85063a.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\rtc_pcf85063a.o: .\SRC\Boards\bsp_config.h
+.\bin\rtc_pcf85063a.o: .\SRC\Boards\bsp_select.h
+.\bin\rtc_pcf85063a.o: .\SRC\Boards\bsp_SNCC70_AHD_TP9950_TX.h
+.\bin\rtc_pcf85063a.o: .\SRC\APP\APP_CFG_SEL.h
+.\bin\rtc_pcf85063a.o: ..\COMMON_SRC\SEN\SEN_TYPE.h

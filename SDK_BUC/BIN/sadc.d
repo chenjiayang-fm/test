@@ -1,0 +1,9 @@
+.\bin\sadc.o: ..\COMMON_SRC\SADC\SADC.c
+.\bin\sadc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\sadc.o: ..\COMMON_SRC\SADC\SADC.h
+.\bin\sadc.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\sadc.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\sadc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\sadc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\sadc.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\sadc.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h

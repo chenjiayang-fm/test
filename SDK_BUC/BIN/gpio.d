@@ -1,0 +1,10 @@
+.\bin\gpio.o: ..\COMMON_SRC\GPIO\GPIO.c
+.\bin\gpio.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\gpio.o: ..\COMMON_SRC\GPIO\GPIO.h
+.\bin\gpio.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\gpio.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\gpio.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\gpio.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\gpio.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\gpio.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\gpio.o: ..\COMMON_SRC\INTC\INTC.h

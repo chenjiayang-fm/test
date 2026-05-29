@@ -1,0 +1,246 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.31.0.0
+Copyright (C) 2020 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: chen jiayang, chen, LIC=TIVNB-2CG8V-LQZ0Q-NADWN-U2XWY-2TLVZ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.31.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARM.DLL V5.31.0.0
+Dialog DLL:      TARMP3.DLL V1.4.0.0
+Target DLL:      Segger\JLTAgdi.dll V1.61.0.0
+Dialog DLL:      TARMP3.DLL V1.4.0.0
+ 
+<h2>Project:</h2>
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC\SDK_BUC.uvproj
+Project File Date:  11/05/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target '510PF_BUC_CAM_RTC676x'
+compiling APP_HS.c...
+SRC\APP\APP_HS.c(829): warning:  #188-D: enumerated type mixed with another type
+                tAPP_KNLInfo.tKNL_Role = uwPAIR_GetTxNumber();
+SRC\APP\APP_HS.c: 1 warning, 0 errors
+compiling APP_XUCMD.C...
+compiling UI.c...
+compiling UI_BUCCAM.c...
+SRC\UI\HS\UI_BUCCAM.c(231): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "uint8_t *"
+        tTWC_Send(TWC_AP_MASTER,TWC_TX_VERSION,Data, Data[0] + 1, 10);
+SRC\UI\HS\UI_BUCCAM.c: 1 warning, 0 errors
+compiling KEY.c...
+compiling PKEY.c...
+compiling AKEY.c...
+compiling GKEY.c...
+compiling RTC_PCF85063A.c...
+compiling BSP.c...
+compiling BSP_Board.c...
+compiling BSP_Drivers.c...
+compiling Buzzer.c...
+compiling KNL.c...
+compiling BUF.c...
+compiling PAIR.c...
+compiling VDO.c...
+compiling ADO.c...
+compiling SEN.c...
+..\COMMON_SRC\SEN\SEN.c(1170): warning:  #177-D: function "SEN_CvbsFieldMergeThread"  was declared but never referenced
+  static void SEN_CvbsFieldMergeThread(void const *argument)
+..\COMMON_SRC\SEN\SEN.c: 1 warning, 0 errors
+compiling H62.c...
+compiling H65.c...
+compiling IMX307.c...
+compiling IMX323.c...
+compiling SC2235.c...
+compiling SC2238H.c...
+compiling SC2239.c...
+compiling SC2332.c...
+compiling RN6752.c...
+compiling TP9950.c...
+compiling GC2053.c...
+compiling H66.c...
+compiling GL3004.c...
+compiling IQ_OPT_SENSOR_RAW.c...
+compiling RC.c...
+..\COMMON_SRC\RC\RC.c(1282): warning:  #177-D: variable "ubBufNumVdoPacketize"  was declared but never referenced
+        uint8_t ubBufNumVdoPacketize;
+..\COMMON_SRC\RC\RC.c: 1 warning, 0 errors
+compiling CLI.c...
+linking...
+Program Size: Code=1254564 RO-data=72032 RW-data=30904 ZI-data=2907960  
+After Build - User command #1: fromelf --bin --output="Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC\BIN\510PF_BUC_CAM_RTC676x.bin" "Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC\BIN\510PF_BUC_CAM_RTC676x.axf"
+After Build - User command #2: .\UTILITY\Merge.bat 510PF_BUC_CAM_RTC676x 0x5351 2A000 16 20 1536
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem                         Generate bin/hex for current target 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -re .\BIN\510PF_BUC_CAM_RTC676x 0x5351 0 .\BIN\ISPMemDrive 
+Open file .\BIN\510PF_BUC_CAM_RTC676x.bin
+Warring ! *** The binary file iSize is 1332676. Not equal to 1335296. ***
+8 bits check sum = d6h
+16 bits check sum = cce3h
+Current CRC16 = ac02h
+Repaired last 2 byte value from 00h to c0h for target CRC16 5351h
+Repaired last 1 byte value from 00h to e8h for target CRC16 5351h
+Create file .\BIN\510PF_BUC_CAM_RTC676x_Rep.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\CONFIG\Header 20 1335296 
+Open file .\CONFIG\Header.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\CONFIG\Header 16 2A000h 
+Open file .\CONFIG\Header.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binVerify ..\..\ ..\COMMON_SRC\CMSIS\ .\CONFIG\Header 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex .\CONFIG\Header.bin .\CONFIG\Header.hex 
+BIN2HEX Ver 1.1 HABT05
+Input bin file    : .\CONFIG\Header.bin
+Output VHDL files : .\CONFIG\Header.hex
+Load Address      : 0000:0000
+Done....
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\510PF_BUC_CAM_RTC676x.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>ren .\BIN\510PF_BUC_CAM_RTC676x_Rep.bin 510PF_BUC_CAM_RTC676x.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\510PF_BUC_CAM_RTC676x_Exec.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex_ext 0x2A000 .\BIN\510PF_BUC_CAM_RTC676x.bin .\BIN\510PF_BUC_CAM_RTC676x_Exec.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem Book Hook Hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex_ext 0x2000 .\BIN\Boot_Hook.bin .\BIN\Boot_Hook.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem sFWU.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>IF EXIST .\BIN\sFWU.bin (
+.\UTILITY\bin2hex_ext 0x1A000 .\BIN\sFWU.bin .\BIN\sFWU.hex  
+ .\UTILITY\HexMerger .\BIN\Boot_Hook.hex .\BIN\sFWU.hex .\BIN\temp1.hex  
+ del .\BIN\Boot_Hook.hex  
+ copy .\BIN\temp1.hex .\BIN\Boot_Hook.hex  
+ del .\BIN\temp1.hex  
+ .\UTILITY\binConverter -gs .\BIN\sFWU 40988 
+) 
+已复制         1 个文件。
+Open file .\BIN\sFWU.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET SFWUSZ=61472 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET /a SFWUSZ-=32 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem                            Merge all hex to SN93700 hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\HexMerger .\CONFIG\Header.hex .\BIN\Boot_Hook.hex .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>IF EXIST .\BIN\SN93700temp.hex (
+.\UTILITY\HexMerger .\BIN\temp1.hex .\BIN\SN93700temp.hex .\BIN\temp2.hex  
+ .\UTILITY\HexMerger .\BIN\temp2.hex .\BIN\510PF_BUC_CAM_RTC676x_Exec.hex .\BIN\SN93700IMD.hex  
+ del .\BIN\temp2.hex  
+ del .\BIN\SN93700temp.hex 
+)  ELSE (.\UTILITY\HexMerger .\BIN\temp1.hex .\BIN\510PF_BUC_CAM_RTC676x_Exec.hex .\BIN\SN93700IMD.hex ) 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\hex2bin .\BIN\SN93700IMD.hex 
+hex2bin v2.2, Copyright (C) 2015 Jacques Pelletier & contributors
+Allocate_Memory_and_Rewind:
+Lowest address:   00000000
+Highest address:  0016FFFF
+Starting address: 00000000
+Max Length:       1507328
+Binary file start = 00000000
+Records start     = 00000000
+Highest address   = 0016FFFF
+Pad Byte          = FF
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -gs .\BIN\SN93700IMD 192 
+Open file .\BIN\SN93700IMD.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\SN93700IMD 192 1507328 
+Open file .\BIN\SN93700IMD.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex_ext 0x0 .\BIN\ISPMemDrive.bin .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex_ext 0xA000 .\BIN\SN93700IMD.bin .\BIN\temp2.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\HexMerger .\BIN\temp1.hex .\BIN\temp2.hex .\BIN\FW_SN93700.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\hex2bin .\BIN\FW_SN93700.hex 
+hex2bin v2.2, Copyright (C) 2015 Jacques Pelletier & contributors
+Allocate_Memory_and_Rewind:
+Lowest address:   00000000
+Highest address:  00179FFF
+Starting address: 00000000
+Max Length:       1548288
+Binary file start = 00000000
+Records start     = 00000000
+Highest address   = 00179FFF
+Pad Byte          = FF
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -gs .\BIN\FW_SN93700 41156 
+Open file .\BIN\FW_SN93700.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\FW_SN93700 41156 1548288 
+Open file .\BIN\FW_SN93700.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\FW_SN93700 41160 1536 
+Open file .\BIN\FW_SN93700.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>IF EXIST .\BIN\sFWU.bin (
+.\UTILITY\binModify .\BIN\FW_SN93700 40988 61440  
+ .\UTILITY\binModify .\BIN\FW_SN93700 40984 1A000h 
+) 
+Open file .\BIN\FW_SN93700.bin
+Open file .\BIN\FW_SN93700.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\510PF_BUC_CAM_RTC676x.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>copy .\BIN\FW_SN93700.bin .\BIN\510PF_BUC_CAM_RTC676x.bin 
+已复制         1 个文件。
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>copy .\BIN\FW_SN93700.hex .\BIN\510PF_BUC_CAM_RTC676x.hex 
+已复制         1 个文件。
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp2.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem                            Merge IQ or OSD 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem ----------------------------------------------------------------------------------------- 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET PROFADDR=1536 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET /a PROFADDR*=1024, PROFADDR+=40960 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>if 510PF_BUC_CAM_RTC676x == 510PF_BUC_CU_A7130 set result=true 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>if 510PF_BUC_CAM_RTC676x == 510PF_BUC_CU_RTC676x set result=true 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>if 510PF_BUC_CAM_RTC676x == 510PF_BUC_CU_S2019x set result=true 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>if "" == "true" (goto MergeOSD ) 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\bin2hex_ext  1613824 .\SYSTEM\Profile\Profile.dat .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\HexMerger  .\BIN\FW_SN93700.hex .\BIN\temp1.hex .\BIN\temp2.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\hex2bin  .\BIN\temp2.hex 
+hex2bin v2.2, Copyright (C) 2015 Jacques Pelletier & contributors
+Allocate_Memory_and_Rewind:
+Lowest address:   00000000
+Highest address:  0018BFFF
+Starting address: 00000000
+Max Length:       1622016
+Binary file start = 00000000
+Records start     = 00000000
+Highest address   = 0018BFFF
+Pad Byte          = FF
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>IF EXIST .\BIN\FW_SN93700_IQ.bin (del .\BIN\FW_SN93700_IQ.bin ) 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>IF EXIST .\BIN\FW_SN93700_OSD.bin (del .\BIN\FW_SN93700_OSD.bin ) 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp1.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>rem copy /b .\BIN\temp2.bin+.\SYSTEM\IQ\H62\H62.bin .\BIN\FW_SN93700_IQ.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>copy /b .\BIN\temp2.bin+.\SYSTEM\IQ\H62\H62.bin .\BIN\temp1.bin 
+.\BIN\temp2.bin
+.\SYSTEM\IQ\H62\H62.bin
+已复制         1 个文件。
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET /a DSADDR=PROFADDR+1028 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -gs .\BIN\temp1 1614852 
+Open file .\BIN\temp1.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET FILESZ=0 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>SET /A FILESZ=1720846-40960 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\temp1 1614852 1679886 
+Open file .\BIN\temp1.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>copy /b .\BIN\temp1.bin+.\SYSTEM\DS\DS_OsdImage.dat .\BIN\FW_SN93700_IQ.bin 
+.\BIN\temp1.bin
+.\SYSTEM\DS\DS_OsdImage.dat
+已复制         1 个文件。
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -als .\BIN\FW_SN93700_IQ 4096 
+Open file .\BIN\FW_SN93700_IQ.bin
+Create file .\BIN\FW_SN93700_IQ_Rep.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\FW_SN93700_IQ.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>copy .\BIN\FW_SN93700_IQ_Rep.bin .\BIN\FW_SN93700_IQ.bin /Y 
+已复制         1 个文件。
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\FW_SN93700_IQ_Rep.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binConverter -gs .\BIN\FW_SN93700_IQ 41156 
+Open file .\BIN\FW_SN93700_IQ.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\FW_SN93700_IQ 41156 1769472 
+Open file .\BIN\FW_SN93700_IQ.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>.\UTILITY\binModify .\BIN\FW_SN93700_IQ 41160 1536 
+Open file .\BIN\FW_SN93700_IQ.bin
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp2.hex 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp2.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\temp1.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>goto end_merge 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\FW_SN93700.bin 
+Z:\VM_shareFolder\project\无线收发盒\test_crc\SN93700_BUC_SDK v01.00.01.049\SDK_BUC>del .\BIN\FW_SN93700.hex 
+".\BIN\510PF_BUC_CAM_RTC676x.axf" - 0 Error(s), 4 Warning(s).
+Build Time Elapsed:  00:00:38
+</pre>
+</body>
+</html>

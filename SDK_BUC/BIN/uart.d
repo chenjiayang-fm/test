@@ -1,0 +1,14 @@
+.\bin\uart.o: ..\COMMON_SRC\UART\UART.c
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\bin\uart.o: ..\COMMON_SRC\UART\UART.h
+.\bin\uart.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\uart.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\uart.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\uart.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\uart.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\uart.o: ..\COMMON_SRC\CLI\CLI.h

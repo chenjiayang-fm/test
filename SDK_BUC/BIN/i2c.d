@@ -1,0 +1,13 @@
+.\bin\i2c.o: ..\COMMON_SRC\I2C\I2C.c
+.\bin\i2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\i2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\i2c.o: ..\COMMON_SRC\Timer\TIMER.h
+.\bin\i2c.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\i2c.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\i2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\i2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\i2c.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\i2c.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\i2c.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\i2c.o: ..\COMMON_SRC\I2C\I2C.h
+.\bin\i2c.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h

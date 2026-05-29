@@ -1,0 +1,9 @@
+.\bin\intc.o: ..\COMMON_SRC\INTC\INTC.c
+.\bin\intc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\intc.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\intc.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\intc.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\intc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\intc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\intc.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\intc.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h

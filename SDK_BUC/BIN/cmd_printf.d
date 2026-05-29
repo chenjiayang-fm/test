@@ -1,0 +1,11 @@
+.\bin\cmd_printf.o: ..\COMMON_SRC\CLI\command\cmd_printf.c
+.\bin\cmd_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\cmd_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CLI\include\cmd_printf.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\cmd_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\cmd_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\cmd_printf.o: ..\COMMON_SRC\CLI\CLI.h

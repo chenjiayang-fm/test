@@ -1,0 +1,10 @@
+.\bin\wdt.o: ..\COMMON_SRC\WDT\WDT.c
+.\bin\wdt.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\wdt.o: ..\COMMON_SRC\WDT\WDT.h
+.\bin\wdt.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\wdt.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\wdt.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\wdt.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\wdt.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\wdt.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\wdt.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h

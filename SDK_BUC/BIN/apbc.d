@@ -1,0 +1,10 @@
+.\bin\apbc.o: ..\COMMON_SRC\APBC\APBC.c
+.\bin\apbc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\apbc.o: ..\COMMON_SRC\APBC\APBC.h
+.\bin\apbc.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\apbc.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\apbc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\apbc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\apbc.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\apbc.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\apbc.o: ..\COMMON_SRC\INTC\INTC.h

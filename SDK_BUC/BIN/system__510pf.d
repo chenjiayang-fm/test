@@ -1,0 +1,11 @@
+.\bin\system__510pf.o: ..\COMMON_SRC\CMSIS\system__510PF.c
+.\bin\system__510pf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\system__510pf.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\system__510pf.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\system__510pf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\system__510pf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\system__510pf.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\system__510pf.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\system__510pf.o: ..\COMMON_LIB\header\RTC_API.h
+.\bin\system__510pf.o: ..\COMMON_SRC\WDT\WDT.h
+.\bin\system__510pf.o: ..\COMMON_LIB\header\DDR_API.h

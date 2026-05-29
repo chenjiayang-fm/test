@@ -1,0 +1,15 @@
+.\bin\ui_uart1.o: SRC\UI\HS\UI_UART1.c
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\bin\ui_uart1.o: ..\COMMON_SRC\CLI\CLI.h
+.\bin\ui_uart1.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\ui_uart1.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\ui_uart1.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\ui_uart1.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\ui_uart1.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\ui_uart1.o: SRC\UI\HS\UI_UART1.h
+.\bin\ui_uart1.o: SRC\UI\HS\UI_CMD.h

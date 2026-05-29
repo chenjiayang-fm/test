@@ -1,0 +1,13 @@
+.\bin\ui_cmd.o: SRC\UI\HS\UI_CMD.c
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\bin\ui_cmd.o: ..\COMMON_SRC\CLI\CLI.h
+.\bin\ui_cmd.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\ui_cmd.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\ui_cmd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\ui_cmd.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\ui_cmd.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\ui_cmd.o: SRC\UI\HS\UI_CMD.h

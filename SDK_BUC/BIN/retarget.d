@@ -1,0 +1,13 @@
+.\bin\retarget.o: ..\COMMON_SRC\CMSIS\Retarget.c
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\rt_misc.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\time.h
+.\bin\retarget.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\retarget.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\retarget.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\retarget.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
